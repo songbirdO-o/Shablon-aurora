@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=no-invoker
+Icon=ru.pmifi.godotdemo
+Exec=/usr/bin/ru.pmifi.godotdemo --main-pack /usr/share/ru.pmifi.godotdemo/resources.pck
+Name=Godot Demo
+Comment=Godot demo application for Aurora OS
+Categories=Game
+
+[X-Application]
+Permissions=Audio
+OrganizationName=ru.pmifi
+ApplicationName=godotdemo
